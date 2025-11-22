@@ -1,0 +1,129 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+.env
+.env.local
+.env.*.local
+
+# FastAPI/Uvicorn
+*.log
+.uvicorn.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Node.js / Frontend
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+dist/
+build/
+.next/
+out/
+
+# Vite
+.vite/
+
+# Tailwind CSS
+.tailwindcss/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Git
+.git/
+.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# API Keys & Secrets (IMPORTANT!)
+*.pem
+*.key
+*.pfx
+*.p12
+.credentials
+
+# Backend specific
+Backend/venv/
+Backend/.venv/
+Backend/*.log
+Backend/.env
+Backend/.env.local
+Backend/app/__pycache__/
+Backend/app/models/__pycache__/
+Backend/app/routes/__pycache__/
+Backend/app/services/__pycache__/
+
+# Frontend specific
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+Frontend/.env
+Frontend/.env.local
+Frontend/.vite/
+Frontend/.parcel-cache/
+
+# Lock files (optional - uncomment if you want to track them)
+# Frontend/package-lock.json
+# Frontend/yarn.lock
+
+# Misc
+*.bak
+*.tmp
+temp/
+tmp/
